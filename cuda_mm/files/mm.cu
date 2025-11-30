@@ -19,8 +19,9 @@
 // you may define other functions here!
 
 dim3 getDimGrid(const int m, const int n) {
-	dim3 dimGrid(n/TILEX,n/TILEY);
-	return dimGrid;
+    dim3 dimGrid((n + TILEX - 1)/TILEX,
+                 (n + TILEY - 1)/TILEY);
+    return dimGrid;
 }
 dim3 getDimBlock(const int m, const int n) {
 	dim3 dimBlock(TILEX,TILEY);
